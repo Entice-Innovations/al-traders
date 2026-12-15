@@ -1,8 +1,11 @@
 {
-  "crons": [
-    {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "neon-keepalive": {
+      "schedule": "0 6 * * *",
+      "timezone": "Asia/Kolkata",
       "path": "/api/keepalive",
-      "schedule": "0 6 * * *"
+      "requestMethod": "GET"
     }
-  ]
+  }
 }

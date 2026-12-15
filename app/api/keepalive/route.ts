@@ -1,7 +1,7 @@
 import { ListObjectsV2Command } from "@aws-sdk/client-s3";
 import { BUCKET, s3 } from "@/lib/s3";
 
-// Called once a day by Vercel Cron (see vercel.json) so the Neon project
+// Called once a day by Vercel Schedules (see vercel.json) so the Neon project
 // always shows recent activity. Vercel sends "Authorization: Bearer <CRON_SECRET>".
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
