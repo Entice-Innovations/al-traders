@@ -1,16 +1,10 @@
-import { GetObjectCommand, S3Client, S3ServiceException } from "@aws-sdk/client-s3";
+import { GetObjectCommand, S3ServiceException } from "@aws-sdk/client-s3";
+import { BUCKET, s3 } from "@/lib/s3";
 
 // Streams images from the private Neon S3-compatible bucket so the bucket
 // credentials never reach the browser. Usage: /api/images/product_images/<file>
 export const runtime = "nodejs";
 
-const s3 = new S3Client({
-  endpoint: process.env.AWS_ENDPOINT_URL_S3,
-  region: process.env.AWS_REGION,
-  forcePathStyle: true,
-});
-
-const BUCKET = process.env.S3_BUCKET ?? "altraders";
 const ALLOWED_PREFIXES = ["general/", "product_images/"];
 const ROUTE_PREFIX = "/api/images/";
 
