@@ -16,7 +16,7 @@ const Logo: FC<LogoProps> = ({ logoText = "YourLogo", className }) => {
     >
       <Image
         src={
-          "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/general/al-traders.png"
+          "/api/images/general/al-traders.png"
         }
         alt="Al Traders Image"
         width={50}

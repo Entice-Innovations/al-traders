@@ -23,7 +23,7 @@ function HeaderImages({
       <Image
         src={
           img === "bull"
-            ? "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/general/bulls.png"
+            ? "/api/images/general/bulls.png"
             : "/al-traders.png"
         }
         alt="bulls image"

@@ -8,31 +8,31 @@ function ProductsSection() {
     {
       id: 1,
       image:
-        "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/product_images/7%20GRINDING%20WHEEL.png",
+        "/api/images/product_images/7%20GRINDING%20WHEEL.png",
       title: "Item 1",
     },
     {
       id: 2,
       image:
-        "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/product_images/NOSE%20PLIER.png",
+        "/api/images/product_images/NOSE%20PLIER.png",
       title: "Item 2",
     },
     {
       id: 3,
       image:
-        "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/product_images/SPIRIT%20LEVEL.png",
+        "/api/images/product_images/SPIRIT%20LEVEL.png",
       title: "Item 3",
     },
     {
       id: 4,
       image:
-        "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/product_images/ABRASIVE%20WATER%20PAPER.png",
+        "/api/images/product_images/ABRASIVE%20WATER%20PAPER.png",
       title: "Item 4",
     },
     {
       id: 5,
       image:
-        "https://mfudfrexjmgxidwugcyw.supabase.co/storage/v1/object/public/medium_scale_enterprises/altraders/product_images/TESTER.png",
+        "/api/images/product_images/TESTER.png",
       title: "Item 4",
     },
   ];
